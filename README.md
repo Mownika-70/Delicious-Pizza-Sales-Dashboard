@@ -1,4 +1,4 @@
-# Delicious Pizza Sales Dashboard
+# 🍕 Delicious Pizza Sales Dashboard
 
 An interactive Power BI dashboard for pizza sales analysis.
 
